@@ -283,7 +283,7 @@
       '"/><path fill="#F7931A" fill-rule="evenodd" d="' + ringsPath(b.accent) + '"/></svg>';
   }
   var BLANK = { id: 'blank', label: 'Blank', rings: [] };       // nothing on the back: the easy print on a one-filament machine
-  var PICTURES = [BLANK].concat(IMAGES); if (EKASI) PICTURES.splice(2, 0, EKASI);
+  var PICTURES = [BLANK].concat(IMAGES); if (EKASI) PICTURES.push(EKASI);
   // Bitcoin Ekasi's logo comes with Bitcoin Ekasi's address unless the visitor has typed their own.
   // Picking something else hands that borrowed address back.
   function choose(im) {
